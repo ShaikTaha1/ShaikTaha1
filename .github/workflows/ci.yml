@@ -52,3 +52,63 @@ jobs:
       - name: Test data-anomaly-zscore-monitor
         working-directory: projects/data-anomaly-zscore-monitor
         run: python -m unittest discover -s tests -v
+      - name: Test consistent-hash-ring
+        working-directory: projects/consistent-hash-ring
+        run: python -m unittest discover -s tests -v
+      - name: Test token-bucket-rate-limiter
+        working-directory: projects/token-bucket-rate-limiter
+        run: python -m unittest discover -s tests -v
+      - name: Test bloom-filter-dedup-engine
+        working-directory: projects/bloom-filter-dedup-engine
+        run: python -m unittest discover -s tests -v
+      - name: Test lsm-memtable-compactor
+        working-directory: projects/lsm-memtable-compactor
+        run: python -m unittest discover -s tests -v
+      - name: Test circuit-breaker-resilience
+        working-directory: projects/circuit-breaker-resilience
+        run: python -m unittest discover -s tests -v
+      - name: Test parquet-partition-compactor
+        working-directory: projects/parquet-partition-compactor
+        run: python -m unittest discover -s tests -v
+      - name: Test scd-type-strategy-engine
+        working-directory: projects/scd-type-strategy-engine
+        run: python -m unittest discover -s tests -v
+      - name: Test fx-multi-currency-normalizer
+        working-directory: projects/fx-multi-currency-normalizer
+        run: python -m unittest discover -s tests -v
+      - name: Test data-retention-gdpr-eraser
+        working-directory: projects/data-retention-gdpr-eraser
+        run: python -m unittest discover -s tests -v
+      - name: Test openlineage-event-validator
+        working-directory: projects/openlineage-event-validator
+        run: python -m unittest discover -s tests -v
+      - name: Test slo-error-budget-tracker
+        working-directory: projects/slo-error-budget-tracker
+        run: python -m unittest discover -s tests -v
+      - name: Test prometheus-metrics-emitter
+        working-directory: projects/prometheus-metrics-emitter
+        run: python -m unittest discover -s tests -v
+      - name: Test incident-correlation-engine
+        working-directory: projects/incident-correlation-engine
+        run: python -m unittest discover -s tests -v
+      - name: Test psi-feature-drift-detector
+        working-directory: projects/psi-feature-drift-detector
+        run: python -m unittest discover -s tests -v
+      - name: Test snowflake-clustering-advisor
+        working-directory: projects/snowflake-clustering-advisor
+        run: python -m unittest discover -s tests -v
+      - name: Test hybrid-rrf-search-engine
+        working-directory: projects/hybrid-rrf-search-engine
+        run: python -m unittest discover -s tests -v
+      - name: Test chunking-ablation-bench
+        working-directory: projects/chunking-ablation-bench
+        run: python -m unittest discover -s tests -v
+      - name: Test agent-trace-replay-harness
+        working-directory: projects/agent-trace-replay-harness
+        run: python -m unittest discover -s tests -v
+      - name: Test citation-grounding-verifier
+        working-directory: projects/citation-grounding-verifier
+        run: python -m unittest discover -s tests -v
+      - name: Test yaml-odcs-contract-parser
+        working-directory: projects/yaml-odcs-contract-parser
+        run: python -m unittest discover -s tests -v
