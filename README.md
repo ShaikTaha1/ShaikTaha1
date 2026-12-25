@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/shaiktaha"><img src="https://img.shields.io/badge/LinkedIn-shaiktaha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/ShaikTaha1"><img src="https://img.shields.io/badge/GitHub-ShaikTaha1-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://taha-shaik-it-04x5bjn.gamma.site"><img src="https://img.shields.io/badge/Portfolio-Live-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://shaiktaha1.github.io"><img src="https://img.shields.io/badge/Portfolio-shaiktaha1.github.io-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 <p align="center">
