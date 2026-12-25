@@ -87,12 +87,20 @@ flowchart TB
 
 ---
 
-### Applied Cloud, Warehouse & RAG Builds
+### Reliability & Verification Matrix
 
-- [**`Cricket_Analytics`**](https://github.com/ShaikTaha1/Cricket_Analytics) — Layered Snowflake SQL pipeline (`raw` → `clean` → `data quality` → star-schema fact/dimension tables).
-- [**`PizzaSalesAnalysis`**](https://github.com/ShaikTaha1/PizzaSalesAnalysis) — Azure Databricks analytics pipeline with KPI dataset outputs and visual reporting.
-- [**`project3`**](https://github.com/ShaikTaha1/project3) — Azure Databricks notebooks implementing storage mount and Bronze → Silver → Gold transformations.
-- [**`TravelItenaryChatbot`**](https://github.com/ShaikTaha1/TravelItenaryChatbot) — Weaviate vector retrieval + LLM fallback with Precision/Recall/F1 response evaluation.
+| Component | Key Invariant / Guarantee | Failure-Mode / Security Coverage |
+| --- | --- | --- |
+| `medallion-lakehouse-data-quality` | `Bronze == Silver + Quarantine + Superseded` | Replay idempotency, out-of-order updates, >40% quarantine `WARN` gate |
+| `cdc-event-stream-processor` | Monotonic LSN per key + durable offset | Stale event rejection, `DELETE` tombstones, malformed-JSON DLQ |
+| `sql-lineage-column-tracer` | CTE-resolved source → target column graph | Comment stripping, alias resolution, upstream/downstream BFS |
+| `snowflake-cost-guard` | Deterministic credit/USD cost attribution | Remote disk spill, poor pruning, `CROSS JOIN`, oversized warehouse |
+| `data-contract-validator` | Strict backward-compatibility gate | Missing required cols, type/enum/regex/min/unique violations |
+| `data-ops-ai-agent` | Zero unapproved state mutations | Path traversal block, indirect prompt-injection resistance, secret redaction |
+| `mcp-warehouse-tool-server` | Read-only URI mode + single `SELECT`/`WITH` | Blocks DDL/DML/`ATTACH`/`PRAGMA`/multi-statement, enforced row caps |
+| `rag-eval-harness` | Reproducible IR ranking evaluation | Precision@K, Recall@K, MRR, NDCG@K, faithfulness token overlap |
+| `airflow-dag-static-auditor` | Static AST inspection (no DAG imports) | Hardcoded secrets, top-level I/O, dynamic `start_date`, duplicate `task_id` |
+| `azure-databricks-migration-toolkit` | Deterministic 0–100 readiness scoring | T-SQL/Oracle dialect rules with Spark SQL & Snowflake rewrite hints |
 
 ---
 
