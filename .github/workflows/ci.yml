@@ -1,10 +1,8 @@
 name: CI
-
 on:
   push:
     branches: [main]
   pull_request:
-
 jobs:
   test-showcase-projects:
     runs-on: ubuntu-latest
@@ -12,7 +10,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: '3.12'
       - name: Test azure-databricks-migration-toolkit
         working-directory: projects/azure-databricks-migration-toolkit
         run: python -m unittest discover -s tests -v
@@ -111,4 +109,19 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Test yaml-odcs-contract-parser
         working-directory: projects/yaml-odcs-contract-parser
+        run: python -m unittest discover -s tests -v
+      - name: Test raft-leader-election
+        working-directory: projects/raft-leader-election
+        run: python -m unittest discover -s tests -v
+      - name: Test vector-clock-causality
+        working-directory: projects/vector-clock-causality
+        run: python -m unittest discover -s tests -v
+      - name: Test hyperloglog-cardinality
+        working-directory: projects/hyperloglog-cardinality
+        run: python -m unittest discover -s tests -v
+      - name: Test count-min-sketch
+        working-directory: projects/count-min-sketch
+        run: python -m unittest discover -s tests -v
+      - name: Test outbox-idempotency-engine
+        working-directory: projects/outbox-idempotency-engine
         run: python -m unittest discover -s tests -v

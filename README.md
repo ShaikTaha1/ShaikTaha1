@@ -1,20 +1,20 @@
 <p align="center">
-  <img src="./assets/hero-banner.svg?v=4" alt="Taha Shaik — Data Platform & AI Systems Engineer (40 Systems)" width="100%" />
+  <img src="./assets/hero-banner.svg?v=5" alt="Taha Shaik — Data Platform & AI Systems Engineer (45 Systems)" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shaiktaha"><img src="https://img.shields.io/badge/LinkedIn-shaiktaha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/ShaikTaha1"><img src="https://img.shields.io/badge/GitHub-ShaikTaha1-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://shaiktaha1.github.io"><img src="https://img.shields.io/badge/Interactive%20Lab-shaiktaha1.github.io-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://shaiktaha1.github.io"><img src="https://img.shields.io/badge/7%20Live%20Labs-shaiktaha1.github.io-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
-## Reference Platform Architecture (40 CI-Verified Systems)
+## Reference Platform Architecture (45 CI-Verified Systems)
 
-All **40 open-source systems** run locally with **zero third-party runtime dependencies**, unit tests, `ADR-001` records, `SECURITY.md`, `CONTRIBUTING.md`, and **11/11 green GitHub Actions CI workflows** (10 standalone repos + 30 modular systems inside `projects/`). Try the live client-side playground at **[shaiktaha1.github.io](https://shaiktaha1.github.io/#playground)**.
+All **45 open-source systems** run locally with **zero third-party runtime dependencies**, unit tests, `ADR-001` records, `SECURITY.md`, `CONTRIBUTING.md`, **10/10 standalone `v1.0.0` releases**, and **11/11 green GitHub Actions CI workflows** (10 standalone repos + 35 modular systems inside `projects/`). Try **7 live client-side engineering labs** at **[shaiktaha1.github.io](https://shaiktaha1.github.io/#playground)**.
 
 <p align="center">
   <img src="./assets/platform-architecture.svg?v=3" alt="Reference Data Platform and AI Systems Architecture" width="100%" />
@@ -30,14 +30,14 @@ All **40 open-source systems** run locally with **zero third-party runtime depen
   <img src="./assets/benchmark-throughput.svg?v=3" alt="Measured Medallion Lakehouse Pipeline Throughput and Latency" width="100%" />
 </p>
 
-- **Lakehouse (`v1.0.0`):** [`medallion-lakehouse-data-quality`](https://github.com/ShaikTaha1/medallion-lakehouse-data-quality) — `13,589 rows/s` measured, OpenLineage emitter, `Dockerfile`, Azure ADLS Gen2 Terraform, `ADR-001`, Python `3.11–3.13` matrix CI (**8/8 tests**).
+- **Lakehouse (`v1.0.0`):** [`medallion-lakehouse-data-quality`](https://github.com/ShaikTaha1/medallion-lakehouse-data-quality) — `13,589 rows/s` measured, OpenLineage emitter, `Dockerfile`, **Azure / AWS / GCP Terraform**, `SQLite WAL` benchmark, `ADR-001`, Python `3.11–3.13` matrix CI (**8/8 tests**).
 - **CDC (`v1.0.0`):** [`cdc-event-stream-processor`](https://github.com/ShaikTaha1/cdc-event-stream-processor) — `76,374 events/s` measured (`10,000` events in `130.9 ms`), monotonic LSN & tombstones, `ADR-001`, custom SVG (**3/3 tests**).
 
 <p align="center">
   <img src="./assets/agent-safety-flow.svg?v=3" alt="DataOps AI Agent Defense-in-Depth and HITL Safety Boundary" width="100%" />
 </p>
 
-- **AI Agent (`v1.0.0`):** [`data-ops-ai-agent`](https://github.com/ShaikTaha1/data-ops-ai-agent) — `RFC-001`, HMAC-SHA256 signed HITL approval packets, `Dockerfile`, adversarial prompt-injection & path-traversal tests (**11/11 tests**).
+- **AI Agent (`v1.0.0`):** [`data-ops-ai-agent`](https://github.com/ShaikTaha1/data-ops-ai-agent) — `RFC-001`, integrated firewall + entropy secret check + cost router + numeric grounding + sandboxed AST math, HMAC-SHA256 HITL packets, `Dockerfile` (**14/14 tests**).
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
@@ -60,7 +60,7 @@ All **40 open-source systems** run locally with **zero third-party runtime depen
 
 ---
 
-## 30 Modular Platform Systems (`projects/` — All Tested in CI)
+## 35 Modular Platform Systems (`projects/` — All Tested in CI)
 
 ### Governance, Compliance, ML Infra & AI Security (11–20)
 [`schema-registry-compat-engine`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/schema-registry-compat-engine) · [`pii-redaction-compliance-gate`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/pii-redaction-compliance-gate) · [`dbt-model-complexity-profiler`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/dbt-model-complexity-profiler) · [`query-plan-cost-estimator`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/query-plan-cost-estimator) · [`incremental-watermark-orchestrator`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/incremental-watermark-orchestrator) · [`llm-prompt-injection-firewall`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/llm-prompt-injection-firewall) · [`semantic-cache-vector-store`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/semantic-cache-vector-store) · [`feature-store-point-in-time`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/feature-store-point-in-time) · [`llm-token-cost-router`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/llm-token-cost-router) · [`data-anomaly-zscore-monitor`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/data-anomaly-zscore-monitor)
@@ -77,14 +77,17 @@ All **40 open-source systems** run locally with **zero third-party runtime depen
 ### AI Infrastructure, Agents & Contracts (36–40)
 [`hybrid-rrf-search-engine`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/hybrid-rrf-search-engine) · [`chunking-ablation-bench`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/chunking-ablation-bench) · [`agent-trace-replay-harness`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/agent-trace-replay-harness) · [`citation-grounding-verifier`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/citation-grounding-verifier) · [`yaml-odcs-contract-parser`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/yaml-odcs-contract-parser)
 
+### Consensus, Probabilistic & Transactional Reliability (41–45)
+[`raft-leader-election`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/raft-leader-election) · [`vector-clock-causality`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/vector-clock-causality) · [`hyperloglog-cardinality`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/hyperloglog-cardinality) · [`count-min-sketch`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/count-min-sketch) · [`outbox-idempotency-engine`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/outbox-idempotency-engine)
+
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
-## Engineering Verification Matrix (40/40 Complete)
+## Engineering Verification Matrix (45/45 Complete)
 
 <p align="center">
-  <img src="./assets/coverage-matrix.svg?v=4" alt="40-System Engineering Verification Matrix" width="100%" />
+  <img src="./assets/coverage-matrix.svg?v=5" alt="45-System Engineering Verification Matrix" width="100%" />
 </p>
 
 **Education:** M.S. in Information Systems — Northeastern University, Toronto, ON · **Contact:** [linkedin.com/in/shaiktaha](https://www.linkedin.com/in/shaiktaha) · **Portfolio:** [shaiktaha1.github.io](https://shaiktaha1.github.io)
