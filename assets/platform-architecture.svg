@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 638" width="1200" height="638" role="img" aria-label="Reference Data Platform and AI Systems Architecture (20 Systems)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 848" width="1200" height="848" role="img" aria-label="Reference Data Platform and AI Systems Architecture (45 Systems)">
   <defs>
     <linearGradient id="archbg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#09101E"/>
@@ -15,9 +15,9 @@
     </marker>
   </defs>
 
-  <rect width="1200" height="638" rx="14" fill="url(#archbg)" stroke="#334155"/>
-  <text x="34" y="38" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F8FAFC">Reference Data Platform &amp; AI Systems Architecture (20 Systems)</text>
-  <text x="34" y="59" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">20 cohesive, zero-dependency modules spanning ingestion, storage, governance, FinOps, ML stores, security, MCP tooling &amp; HITL agents</text>
+  <rect width="1200" height="848" rx="14" fill="url(#archbg)" stroke="#334155"/>
+  <text x="34" y="38" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F8FAFC">Reference Data Platform &amp; AI Systems Architecture (45 Systems)</text>
+  <text x="34" y="59" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">45 cohesive, zero-dependency modules · 10 standalone v1.0.0 repos + 35 modular systems · 11/11 CI workflows green</text>
 
   <!-- Plane 1: Ingestion & Lakehouse -->
   <rect x="28" y="80" width="1144" height="118" rx="12" fill="#0C172A" stroke="#1E3A5F" stroke-dasharray="5,4"/>
@@ -150,5 +150,41 @@
     <rect x="492" y="572" width="212" height="32" rx="6" fill="#1E1B2E" stroke="#F472B6" stroke-opacity="0.7"/><text x="598" y="592" text-anchor="middle" fill="#FCE7F3">feature-store-asof</text>
     <rect x="716" y="572" width="212" height="32" rx="6" fill="#1E1B2E" stroke="#F472B6" stroke-opacity="0.7"/><text x="822" y="592" text-anchor="middle" fill="#FCE7F3">llm-token-cost-router</text>
     <rect x="940" y="572" width="216" height="32" rx="6" fill="#1E1B2E" stroke="#F472B6" stroke-opacity="0.7"/><text x="1048" y="592" text-anchor="middle" fill="#FCE7F3">data-anomaly-mad-monitor</text>
+  </g>
+
+  <!-- Plane 5: Distributed Systems, Cloud Internals, SRE & Hybrid RAG (Systems 21-45) -->
+  <rect x="28" y="634" width="1144" height="194" rx="12" fill="#0B1829" stroke="#0E7490" stroke-dasharray="5,4"/>
+  <text x="44" y="655" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#22D3EE" letter-spacing="0.9">PLANE 5 · DISTRIBUTED INTERNALS, STORAGE, SRE, PROBABILISTIC &amp; HYBRID AI (21–45)</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.9" font-weight="600">
+    <!-- Row 1: 21-25 -->
+    <rect x="44" y="667" width="212" height="26" rx="5" fill="#132238" stroke="#38BDF8" stroke-opacity="0.6"/><text x="150" y="684" text-anchor="middle" fill="#E0F2FE">consistent-hash-ring</text>
+    <rect x="268" y="667" width="212" height="26" rx="5" fill="#132238" stroke="#38BDF8" stroke-opacity="0.6"/><text x="374" y="684" text-anchor="middle" fill="#E0F2FE">token-bucket-rate-limiter</text>
+    <rect x="492" y="667" width="212" height="26" rx="5" fill="#132238" stroke="#38BDF8" stroke-opacity="0.6"/><text x="598" y="684" text-anchor="middle" fill="#E0F2FE">bloom-filter-dedup</text>
+    <rect x="716" y="667" width="212" height="26" rx="5" fill="#132238" stroke="#38BDF8" stroke-opacity="0.6"/><text x="822" y="684" text-anchor="middle" fill="#E0F2FE">lsm-memtable-compactor</text>
+    <rect x="940" y="667" width="216" height="26" rx="5" fill="#132238" stroke="#38BDF8" stroke-opacity="0.6"/><text x="1048" y="684" text-anchor="middle" fill="#E0F2FE">circuit-breaker-resilience</text>
+    <!-- Row 2: 26-30 -->
+    <rect x="44" y="699" width="212" height="26" rx="5" fill="#0F2526" stroke="#2DD4BF" stroke-opacity="0.6"/><text x="150" y="716" text-anchor="middle" fill="#CCFBF1">parquet-partition-compactor</text>
+    <rect x="268" y="699" width="212" height="26" rx="5" fill="#0F2526" stroke="#2DD4BF" stroke-opacity="0.6"/><text x="374" y="716" text-anchor="middle" fill="#CCFBF1">scd-type-strategy-engine</text>
+    <rect x="492" y="699" width="212" height="26" rx="5" fill="#0F2526" stroke="#2DD4BF" stroke-opacity="0.6"/><text x="598" y="716" text-anchor="middle" fill="#CCFBF1">fx-multi-currency-norm</text>
+    <rect x="716" y="699" width="212" height="26" rx="5" fill="#0F2526" stroke="#2DD4BF" stroke-opacity="0.6"/><text x="822" y="716" text-anchor="middle" fill="#CCFBF1">data-retention-gdpr-eraser</text>
+    <rect x="940" y="699" width="216" height="26" rx="5" fill="#0F2526" stroke="#2DD4BF" stroke-opacity="0.6"/><text x="1048" y="716" text-anchor="middle" fill="#CCFBF1">openlineage-event-validator</text>
+    <!-- Row 3: 31-35 -->
+    <rect x="44" y="731" width="212" height="26" rx="5" fill="#1E1D34" stroke="#A78BFA" stroke-opacity="0.6"/><text x="150" y="748" text-anchor="middle" fill="#EDE9FE">slo-error-budget-tracker</text>
+    <rect x="268" y="731" width="212" height="26" rx="5" fill="#1E1D34" stroke="#A78BFA" stroke-opacity="0.6"/><text x="374" y="748" text-anchor="middle" fill="#EDE9FE">prometheus-metrics-emitter</text>
+    <rect x="492" y="731" width="212" height="26" rx="5" fill="#1E1D34" stroke="#A78BFA" stroke-opacity="0.6"/><text x="598" y="748" text-anchor="middle" fill="#EDE9FE">incident-correlation-engine</text>
+    <rect x="716" y="731" width="212" height="26" rx="5" fill="#1E1D34" stroke="#A78BFA" stroke-opacity="0.6"/><text x="822" y="748" text-anchor="middle" fill="#EDE9FE">psi-feature-drift-detector</text>
+    <rect x="940" y="731" width="216" height="26" rx="5" fill="#1E1D34" stroke="#A78BFA" stroke-opacity="0.6"/><text x="1048" y="748" text-anchor="middle" fill="#EDE9FE">snowflake-clustering-advisor</text>
+    <!-- Row 4: 36-40 -->
+    <rect x="44" y="763" width="212" height="26" rx="5" fill="#23192D" stroke="#F472B6" stroke-opacity="0.6"/><text x="150" y="780" text-anchor="middle" fill="#FCE7F3">hybrid-rrf-search-engine</text>
+    <rect x="268" y="763" width="212" height="26" rx="5" fill="#23192D" stroke="#F472B6" stroke-opacity="0.6"/><text x="374" y="780" text-anchor="middle" fill="#FCE7F3">chunking-ablation-bench</text>
+    <rect x="492" y="763" width="212" height="26" rx="5" fill="#23192D" stroke="#F472B6" stroke-opacity="0.6"/><text x="598" y="780" text-anchor="middle" fill="#FCE7F3">agent-trace-replay-harness</text>
+    <rect x="716" y="763" width="212" height="26" rx="5" fill="#23192D" stroke="#F472B6" stroke-opacity="0.6"/><text x="822" y="780" text-anchor="middle" fill="#FCE7F3">citation-grounding-verifier</text>
+    <rect x="940" y="763" width="216" height="26" rx="5" fill="#23192D" stroke="#F472B6" stroke-opacity="0.6"/><text x="1048" y="780" text-anchor="middle" fill="#FCE7F3">yaml-odcs-contract-parser</text>
+    <!-- Row 5: 41-45 -->
+    <rect x="44" y="795" width="212" height="26" rx="5" fill="#261F14" stroke="#FBBF24" stroke-opacity="0.6"/><text x="150" y="812" text-anchor="middle" fill="#FEF3C7">raft-leader-election</text>
+    <rect x="268" y="795" width="212" height="26" rx="5" fill="#261F14" stroke="#FBBF24" stroke-opacity="0.6"/><text x="374" y="812" text-anchor="middle" fill="#FEF3C7">vector-clock-causality</text>
+    <rect x="492" y="795" width="212" height="26" rx="5" fill="#261F14" stroke="#FBBF24" stroke-opacity="0.6"/><text x="598" y="812" text-anchor="middle" fill="#FEF3C7">hyperloglog-cardinality</text>
+    <rect x="716" y="795" width="212" height="26" rx="5" fill="#261F14" stroke="#FBBF24" stroke-opacity="0.6"/><text x="822" y="812" text-anchor="middle" fill="#FEF3C7">count-min-sketch</text>
+    <rect x="940" y="795" width="216" height="26" rx="5" fill="#261F14" stroke="#FBBF24" stroke-opacity="0.6"/><text x="1048" y="812" text-anchor="middle" fill="#FEF3C7">outbox-idempotency-engine</text>
   </g>
 </svg>

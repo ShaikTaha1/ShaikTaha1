@@ -17,7 +17,7 @@
 All **45 open-source systems** run locally with **zero third-party runtime dependencies**, unit tests, `ADR-001` records, `SECURITY.md`, `CONTRIBUTING.md`, **10/10 standalone `v1.0.0` releases**, and **11/11 green GitHub Actions CI workflows** (10 standalone repos + 35 modular systems inside `projects/`). Try **7 live client-side engineering labs** at **[shaiktaha1.github.io](https://shaiktaha1.github.io/#playground)**.
 
 <p align="center">
-  <img src="./assets/platform-architecture.svg?v=3" alt="Reference Data Platform and AI Systems Architecture" width="100%" />
+  <img src="./assets/platform-architecture.svg?v=6" alt="Reference Data Platform and AI Systems Architecture (45 Systems)" width="100%" />
 </p>
 
 <p align="center">
