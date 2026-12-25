@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="Reference Data Platform and AI Systems Architecture">
+  <defs>
+    <linearGradient id="archbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09101E"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <marker id="arr-cyan" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#2DD4BF"/>
+    </marker>
+    <marker id="arr-indigo" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#818CF8"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="500" rx="14" fill="url(#archbg)" stroke="#334155"/>
+  <text x="34" y="38" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F8FAFC">Reference Data Platform &amp; AI Systems Architecture</text>
+  <text x="34" y="59" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">10 cohesive, zero-dependency modules spanning ingestion, storage, governance, FinOps, MCP tooling, and HITL agent execution</text>
+
+  <!-- Plane 1: Ingestion & Lakehouse -->
+  <rect x="28" y="80" width="1144" height="118" rx="12" fill="#0C172A" stroke="#1E3A5F" stroke-dasharray="5,4"/>
+  <text x="44" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#38BDF8" letter-spacing="0.9">PLANE 1 · INGESTION, STREAMING &amp; LAKEHOUSE STORAGE</text>
+  
+  <g transform="translate(48, 114)">
+    <rect width="290" height="72" rx="10" fill="#111B2E" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.85"/>
+    <rect x="0" y="0" width="5" height="72" rx="2.5" fill="#38BDF8"/>
+    <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">cdc-event-stream-processor</text>
+    <text x="16" y="45" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">LSN ordering · DELETE tombstones · DLQ</text>
+    <rect x="16" y="54" width="116.5" height="18" rx="4" fill="#38BDF8" fill-opacity="0.16"/>
+    <text x="24" y="67" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#38BDF8">KAFKA-STYLE CDC</text>
+  </g>
+  
+  <g transform="translate(392, 114)">
+    <rect width="345" height="72" rx="10" fill="#111B2E" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.85"/>
+    <rect x="0" y="0" width="5" height="72" rx="2.5" fill="#38BDF8"/>
+    <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">medallion-lakehouse-data-quality</text>
+    <text x="16" y="45" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Bronze → Silver → Gold · SCD2 · 6 DQ gates</text>
+    <rect x="16" y="54" width="163.4" height="18" rx="4" fill="#38BDF8" fill-opacity="0.16"/>
+    <text x="24" y="67" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#38BDF8">ADR-001 · 13.6K ROWS/S</text>
+  </g>
+  
+  <g transform="translate(792, 114)">
+    <rect width="360" height="72" rx="10" fill="#111B2E" stroke="#60A5FA" stroke-width="1.5" stroke-opacity="0.85"/>
+    <rect x="0" y="0" width="5" height="72" rx="2.5" fill="#60A5FA"/>
+    <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">azure-databricks-migration-toolkit</text>
+    <text x="16" y="45" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">T-SQL / Oracle → Spark SQL &amp; Snowflake hints</text>
+    <rect x="16" y="54" width="210.3" height="18" rx="4" fill="#60A5FA" fill-opacity="0.16"/>
+    <text x="24" y="67" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#60A5FA">9 DIALECT RULES · 0-100 SCORE</text>
+  </g>
+
+  <!-- Plane 2: Governance, Lineage & FinOps -->
+  <rect x="28" y="218" width="1144" height="122" rx="12" fill="#0D1928" stroke="#134E4A" stroke-dasharray="5,4"/>
+  <text x="44" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#2DD4BF" letter-spacing="0.9">PLANE 2 · GOVERNANCE, LINEAGE, ORCHESTRATION &amp; FINOPS</text>
+  
+  <g transform="translate(48, 252)">
+    <rect width="260" height="76" rx="10" fill="#111B2E" stroke="#2DD4BF" stroke-width="1.5" stroke-opacity="0.85"/>
+    <rect x="0" y="0" width="5" height="76" rx="2.5" fill="#2DD4BF"/>
+    <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">data-contract-validator</text>
+    <text x="16" y="45" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Schema evolution · enum/regex SLAs</text>
+    <rect x="16" y="54" width="150.0" height="18" rx="4" fill="#2DD4BF" fill-opacity="0.16"/>
+    <text x="24" y="67" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#2DD4BF">BREAKING-CHANGE GATE</text>
+  </g>
+  
+  <g transform="translate(326, 252)">
+    <rect width="266" height="76" rx="10" fill="#111B2E" stroke="#2DD4BF" stroke-width="1.5" stroke-opacity="0.85"/>
+    <rect x="0" y="0" width="5" height="76" rx="2.5" fill="#2DD4BF"/>
+    <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">sql-lineage-column-tracer</text>
+    <text x="16" y="45" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">CTE-aware table &amp; column blast radius</text>
+    <rect x="16" y="54" width="150.0" height="18" rx="4" fill="#2DD4BF" fill-opacity="0.16"/>
+    <text x="24" y="67" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#2DD4BF">MERMAID + JSON GRAPH</text>
+  </g>
+  
+  <g transform="translate(610, 252)">
+    <rect width="258" height="76" rx="10" fill="#111B2E" stroke="#34D399" stroke-width="1.5" stroke-opacity="0.85"/>
+    <rect x="0" y="0" width="5" height="76" rx="2.5" fill="#34D399"/>
+    <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">snowflake-cost-guard</text>
+    <text x="16" y="45" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">QUERY_HISTORY credit burn &amp; spilling</text>
+    <rect x="16" y="54" width="116.5" height="18" rx="4" fill="#34D399" fill-opacity="0.16"/>
+    <text x="24" y="67" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#34D399">FINOPS ANALYZER</text>
+  </g>
+  
+  <g transform="translate(886, 252)">
+    <rect width="266" height="76" rx="10" fill="#111B2E" stroke="#2DD4BF" stroke-width="1.5" stroke-opacity="0.85"/>
+    <rect x="0" y="0" width="5" height="76" rx="2.5" fill="#2DD4BF"/>
+    <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">airflow-dag-static-auditor</text>
+    <text x="16" y="45" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Safe AST lint · secrets · top-level IO</text>
+    <rect x="16" y="54" width="143.3" height="18" rx="4" fill="#2DD4BF" fill-opacity="0.16"/>
+    <text x="24" y="67" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#2DD4BF">ZERO-IMPORT CI GATE</text>
+  </g>
+
+  <!-- Plane 3: Applied AI & Agent Runtime -->
+  <rect x="28" y="360" width="1144" height="118" rx="12" fill="#13152A" stroke="#3730A3" stroke-dasharray="5,4"/>
+  <text x="44" y="382" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#A5B4FC" letter-spacing="0.9">PLANE 3 · APPLIED AI, MCP SERVER &amp; EVALUATION RUNTIME</text>
+  
+  <g transform="translate(48, 394)">
+    <rect width="330" height="72" rx="10" fill="#111B2E" stroke="#818CF8" stroke-width="1.5" stroke-opacity="0.85"/>
+    <rect x="0" y="0" width="5" height="72" rx="2.5" fill="#818CF8"/>
+    <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">mcp-warehouse-tool-server</text>
+    <text x="16" y="45" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Read-only SQL URI · allowlist · row caps</text>
+    <rect x="16" y="54" width="123.2" height="18" rx="4" fill="#818CF8" fill-opacity="0.16"/>
+    <text x="24" y="67" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#818CF8">MCP JSON-RPC 2.0</text>
+  </g>
+  
+  <g transform="translate(432, 394)">
+    <rect width="360" height="72" rx="10" fill="#111B2E" stroke="#A78BFA" stroke-width="1.5" stroke-opacity="0.85"/>
+    <rect x="0" y="0" width="5" height="72" rx="2.5" fill="#A78BFA"/>
+    <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">data-ops-ai-agent</text>
+    <text x="16" y="45" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Tool-calling triage · evaluator · HITL gate</text>
+    <rect x="16" y="54" width="156.70000000000002" height="18" rx="4" fill="#A78BFA" fill-opacity="0.16"/>
+    <text x="24" y="67" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#A78BFA">RFC-001 · 10/10 TESTS</text>
+  </g>
+  
+  <g transform="translate(846, 394)">
+    <rect width="306" height="72" rx="10" fill="#111B2E" stroke="#818CF8" stroke-width="1.5" stroke-opacity="0.85"/>
+    <rect x="0" y="0" width="5" height="72" rx="2.5" fill="#818CF8"/>
+    <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">rag-eval-harness</text>
+    <text x="16" y="45" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">BM25 &amp; title-boost ranking benchmarks</text>
+    <rect x="16" y="54" width="176.8" height="18" rx="4" fill="#818CF8" fill-opacity="0.16"/>
+    <text x="24" y="67" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#818CF8">P@K · R@K · MRR · NDCG@K</text>
+  </g>
+
+  <!-- Connectors -->
+  <line x1="338" y1="150" x2="388" y2="150" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr-cyan)"/>
+  <line x1="792" y1="150" x2="741" y2="150" stroke="#38BDF8" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arr-cyan)"/>
+  <path d="M178,252 L178,208 L445,208 L445,190" fill="none" stroke="#2DD4BF" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+  <path d="M510,186 L510,208 L459,208 L459,248" fill="none" stroke="#2DD4BF" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+  <path d="M620,186 L620,208 L739,208 L739,248" fill="none" stroke="#2DD4BF" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+  <path d="M1019,252 L1019,208 L680,208 L680,190" fill="none" stroke="#2DD4BF" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arr-teal)"/>
+
+  <line x1="378" y1="430" x2="428" y2="430" stroke="#818CF8" stroke-width="2" marker-end="url(#arr-indigo)"/>
+  <line x1="846" y1="430" x2="796" y2="430" stroke="#818CF8" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arr-indigo)"/>
+  <path d="M459,328 L459,350 L540,350 L540,390" fill="none" stroke="#818CF8" stroke-width="1.8" marker-end="url(#arr-indigo)"/>
+  <path d="M739,328 L739,350 L680,350 L680,390" fill="none" stroke="#818CF8" stroke-width="1.8" marker-end="url(#arr-indigo)"/>
+  <path d="M392,165 L350,165 L350,350 L213,350 L213,390" fill="none" stroke="#818CF8" stroke-width="1.6" stroke-dasharray="3,3" marker-end="url(#arr-indigo)"/>
+</svg>

@@ -1,74 +1,64 @@
-# Taha Shaik
+<p align="center">
+  <img src="./assets/hero-banner.svg" alt="Taha Shaik — Data Platform & AI Systems Engineer" width="100%" />
+</p>
 
-**Data Platform & AI Systems Engineer** — Toronto, ON  
-Designing reliable lakehouse pipelines, data governance engines, and least-privilege AI agent tooling.
+<p align="center">
+  <a href="https://www.linkedin.com/in/shaiktaha"><img src="https://img.shields.io/badge/LinkedIn-shaiktaha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/ShaikTaha1"><img src="https://img.shields.io/badge/GitHub-ShaikTaha1-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://taha-shaik-it-04x5bjn.gamma.site"><img src="https://img.shields.io/badge/Portfolio-Live-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/shaiktaha) · [GitHub](https://github.com/ShaikTaha1) · [Portfolio](https://taha-shaik-it-04x5bjn.gamma.site)
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
----
+## Reference Platform Architecture
 
-### Engineering Principles
+All **10 open-source systems** compose into one cohesive **Data Platform & Applied AI Reference Stack**—every module runs locally with zero third-party runtime dependencies and green GitHub Actions CI.
 
-- **Correctness over velocity:** Idempotent ingestion, explicit conservation invariants (`Bronze = Silver + Quarantine + Superseded`), and deterministic replay tests.
-- **Least-privilege AI by default:** Read-only diagnostic tools and SQL guardrails run autonomously; state mutations stay blocked behind human-in-the-loop approval gates.
-- **Documented trade-offs:** Flagship systems ship with ADRs/RFCs covering rejected alternatives, threat models, scale limits, and cloud migration paths.
-- **Honest verification:** Every metric published below is measured locally and verified by GitHub Actions CI—zero mock badges or inflated claims.
+<p align="center">
+  <img src="./assets/platform-architecture.svg" alt="Reference Data Platform and AI Systems Architecture" width="100%" />
+</p>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
-### Reference Platform Architecture
+## Flagship Performance & Benchmarks
 
-All 10 open-source components compose into a unified **Data Platform & Applied AI Reference Stack**—every module runs locally with zero third-party runtime dependencies and green CI:
+Measured end-to-end on single-threaded Python 3.12 + SQLite (`medallion-lakehouse-data-quality/benchmarks/bench_pipeline.py`) including ~5% duplicate replays and ~2% malformed rows quarantined.
 
-```mermaid
-flowchart TB
-    subgraph Ingest["Ingestion & Storage"]
-        CDC["cdc-event-stream-processor\nLSN ordering · tombstones · DLQ"]
-        LH["medallion-lakehouse-data-quality\nBronze → Silver → Gold · SCD2"]
-    end
+<p align="center">
+  <img src="./assets/benchmark-throughput.svg" alt="Measured Medallion Lakehouse Pipeline Throughput and Latency" width="100%" />
+</p>
 
-    subgraph Gov["Governance, Lineage & FinOps"]
-        DC["data-contract-validator\nschema evolution · SLAs"]
-        LIN["sql-lineage-column-tracer\nCTE-aware column graph"]
-        COST["snowflake-cost-guard\ncredit burn · pruning"]
-        DAG["airflow-dag-static-auditor\nAST CI rules · secrets"]
-        MIG["azure-databricks-migration-toolkit\nT-SQL/Oracle → Spark/Snowflake"]
-    end
+- **Architecture Record:** [`ADR-001`](https://github.com/ShaikTaha1/medallion-lakehouse-data-quality/blob/main/docs/ADR-001-lakehouse-design.md) — SHA-256 ingestion ledger, quarantine vs. crash-all trade-offs, SCD Type 2 determinism, explicit scale limits, and Delta/Snowflake mapping.
+- **Verified Suite:** [`medallion-lakehouse-data-quality`](https://github.com/ShaikTaha1/medallion-lakehouse-data-quality) [![CI](https://github.com/ShaikTaha1/medallion-lakehouse-data-quality/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/medallion-lakehouse-data-quality/actions) — **7/7 tests passing** (including failure-mode `WARN` gate & out-of-order replay chaos tests).
 
-    subgraph AI["Applied AI & Agent Runtime"]
-        MCP["mcp-warehouse-tool-server\nguarded read-only JSON-RPC 2.0"]
-        OPS["data-ops-ai-agent\nHITL gating · evaluator loop"]
-        RAG["rag-eval-harness\nBM25 · MRR · NDCG@K"]
-    end
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
-    CDC --> LH
-    DC --> LH
-    DAG --> LH
-    LH --> LIN
-    LH --> COST
-    MIG --> LH
-    LH --> MCP
-    MCP --> OPS
-    LIN --> OPS
-    COST --> OPS
-    RAG --> OPS
-```
+## AI Agent Safety Boundary & HITL Runtime
 
----
+Operational LLM agents reading untrusted logs and SQL risk indirect prompt injection, unauthorized mutations, path traversal, and credential leaks. `data-ops-ai-agent` enforces least-privilege tool boundaries and human-in-the-loop approval by default.
 
-### Flagship Systems (Problem → Design → Verified Evidence)
+<p align="center">
+  <img src="./assets/agent-safety-flow.svg" alt="DataOps AI Agent Defense-in-Depth and HITL Safety Boundary" width="100%" />
+</p>
 
-#### 1. [`medallion-lakehouse-data-quality`](https://github.com/ShaikTaha1/medallion-lakehouse-data-quality) [![CI](https://github.com/ShaikTaha1/medallion-lakehouse-data-quality/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/medallion-lakehouse-data-quality/actions)
-- **Problem:** Batch replays, late updates, malformed payloads, and additive schema drift silently corrupt analytics marts.
-- **Design ([ADR-001](https://github.com/ShaikTaha1/medallion-lakehouse-data-quality/blob/main/docs/ADR-001-lakehouse-design.md)):** SHA-256 ingestion ledger, structured dead-letter quarantine, deterministic SCD Type 2 rebuild ordered by `(updated_at, bronze_id)`, 6 DQ gates, Airflow DAG, and Snowflake/Delta portability mapping.
-- **Verified Evidence:** **7/7 tests passing** (including `WARN` gate & out-of-order replay chaos tests) · Measured single-threaded throughput: **12,164 → 13,589 rows/s** (1k–25k rows, pure Python 3.12 + SQLite).
+- **Safety Spec:** [`RFC-001`](https://github.com/ShaikTaha1/data-ops-ai-agent/blob/main/docs/RFC-001-agent-safety-boundary.md) — threat model, capability matrix, bounded evaluator retries, and phased rollout SLOs.
+- **Verified Suite:** [`data-ops-ai-agent`](https://github.com/ShaikTaha1/data-ops-ai-agent) [![CI](https://github.com/ShaikTaha1/data-ops-ai-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/data-ops-ai-agent/actions) — **10/10 tests passing** (path traversal blocked, indirect prompt injection resisted, `API_KEY`/`PASSWORD`/`Bearer` leak rejection).
 
-#### 2. [`data-ops-ai-agent`](https://github.com/ShaikTaha1/data-ops-ai-agent) [![CI](https://github.com/ShaikTaha1/data-ops-ai-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/data-ops-ai-agent/actions)
-- **Problem:** Operational LLM agents reading untrusted logs and SQL risk prompt injection, unauthorized mutations, path traversal, and credential leaks.
-- **Design ([RFC-001](https://github.com/ShaikTaha1/data-ops-ai-agent/blob/main/docs/RFC-001-agent-safety-boundary.md)):** Framework-free tool-calling loop separating read-only diagnostics from HITL-gated mutations, bounded evaluator-optimizer rubric, JSONL audit logs, and pluggable offline/OpenAI-compatible backend.
-- **Verified Evidence:** **10/10 tests passing** (including path traversal, indirect prompt injection in logs, explicit denial, and `API_KEY`/`PASSWORD`/`Bearer` leak rejection).
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
----
+## Engineering Verification Matrix
+
+<p align="center">
+  <img src="./assets/coverage-matrix.svg" alt="10-System Engineering Verification Matrix" width="100%" />
+</p>
 
 ### Full Platform Suite (10 CI-Verified Systems)
 
@@ -85,28 +75,29 @@ flowchart TB
 | Orchestration | [`airflow-dag-static-auditor`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/airflow-dag-static-auditor) | Zero-import AST linter catching secrets, top-level I/O, `catchup=True`, dup `task_id` | [![CI](https://github.com/ShaikTaha1/ShaikTaha1/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/ShaikTaha1/actions) |
 | Migration | [`azure-databricks-migration-toolkit`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/azure-databricks-migration-toolkit) | T-SQL/Oracle → Databricks Spark SQL / Snowflake compatibility & readiness scorer | [![CI](https://github.com/ShaikTaha1/ShaikTaha1/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/ShaikTaha1/actions) |
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
-### Reliability & Verification Matrix
+## Core Stack & Principles
 
-| Component | Key Invariant / Guarantee | Failure-Mode / Security Coverage |
-| --- | --- | --- |
-| `medallion-lakehouse-data-quality` | `Bronze == Silver + Quarantine + Superseded` | Replay idempotency, out-of-order updates, >40% quarantine `WARN` gate |
-| `cdc-event-stream-processor` | Monotonic LSN per key + durable offset | Stale event rejection, `DELETE` tombstones, malformed-JSON DLQ |
-| `sql-lineage-column-tracer` | CTE-resolved source → target column graph | Comment stripping, alias resolution, upstream/downstream BFS |
-| `snowflake-cost-guard` | Deterministic credit/USD cost attribution | Remote disk spill, poor pruning, `CROSS JOIN`, oversized warehouse |
-| `data-contract-validator` | Strict backward-compatibility gate | Missing required cols, type/enum/regex/min/unique violations |
-| `data-ops-ai-agent` | Zero unapproved state mutations | Path traversal block, indirect prompt-injection resistance, secret redaction |
-| `mcp-warehouse-tool-server` | Read-only URI mode + single `SELECT`/`WITH` | Blocks DDL/DML/`ATTACH`/`PRAGMA`/multi-statement, enforced row caps |
-| `rag-eval-harness` | Reproducible IR ranking evaluation | Precision@K, Recall@K, MRR, NDCG@K, faithfulness token overlap |
-| `airflow-dag-static-auditor` | Static AST inspection (no DAG imports) | Hardcoded secrets, top-level I/O, dynamic `start_date`, duplicate `task_id` |
-| `azure-databricks-migration-toolkit` | Deterministic 0–100 readiness scoring | T-SQL/Oracle dialect rules with Spark SQL & Snowflake rewrite hints |
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Apache Airflow" />
+  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" alt="Snowflake" />
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Kafka%20%2F%20CDC-111827?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka" />
+  <img src="https://img.shields.io/badge/MCP%20JSON--RPC-0F766E?style=flat-square" alt="MCP" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
 
----
+- **Correctness over velocity:** Idempotent ingestion, conservation invariants (`Bronze = Silver + Quarantine + Superseded`), and deterministic replay tests.
+- **Least-privilege AI by default:** Read-only diagnostic tools run autonomously; state mutations remain blocked behind HITL approval gates.
+- **Documented trade-offs:** Flagship ADRs/RFCs cover rejected alternatives, threat models, scale limits, and cloud migration paths.
 
-### Core Stack
-
-`Python` · `SQL` · `Apache Airflow` · `Snowflake` · `Databricks` · `Azure` · `AWS` · `Kafka / CDC` · `Model Context Protocol (MCP)` · `Docker` · `Terraform` · `GitHub Actions`
-
-**Education:** M.S. in Information Systems, Northeastern University (Toronto, ON)  
-**Contact:** [linkedin.com/in/shaiktaha](https://www.linkedin.com/in/shaiktaha)
+**Education:** M.S. in Information Systems — Northeastern University, Toronto, ON · **Contact:** [linkedin.com/in/shaiktaha](https://www.linkedin.com/in/shaiktaha)
