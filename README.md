@@ -84,6 +84,27 @@ All **45 open-source systems** run locally with **zero third-party runtime depen
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
+## GitHub Projects & Reference Influences
+
+Open-source ecosystems that directly influence the architectures, contracts, and reliability patterns across this portfolio:
+
+| Ecosystem | Upstream Repository | How It Influences This Work |
+| --- | --- | --- |
+| Orchestration | [`apache/airflow`](https://github.com/apache/airflow) | DAG static auditing rules, idempotent task design, and backfill safety |
+| Transformation | [`dbt-labs/dbt`](https://github.com/dbt-labs/dbt) | Layered warehouse modeling, DAG complexity profiling, and contract gates |
+| Embedded OLAP | [`duckdb/duckdb`](https://github.com/duckdb/duckdb) | Columnar execution benchmarks (`3.9×` faster `GROUP BY` vs SQLite at 25k rows) |
+| Lakehouse Format | [`apache/iceberg`](https://github.com/apache/iceberg) | Partition evolution, compaction trade-offs, and snapshot isolation patterns |
+| Streaming & CDC | [`apache/kafka`](https://github.com/apache/kafka) | Offset checkpointing, monotonic LSN ordering, tombstones, and DLQ replay |
+| Lineage Standard | [`OpenLineage/OpenLineage`](https://github.com/OpenLineage/OpenLineage) | Run/Job/Dataset event envelopes emitted from `medallion-lakehouse-data-quality` |
+| SQL AST Parsing | [`tobymao/sqlglot`](https://github.com/tobymao/sqlglot) | Reference AST parser (`30.41.0`) cross-checking `sql-lineage-column-tracer` (`100%` parity) |
+| Python EL | [`dlt-hub/dlt`](https://github.com/dlt-hub/dlt) | Schema-aware incremental loading — active issue pitch on [`#4828`](https://github.com/dlt-hub/dlt/issues/4828#issuecomment-8070954738) |
+| Tool Protocol | [`modelcontextprotocol/python-sdk`](https://github.com/modelcontextprotocol/python-sdk) | Least-privilege, read-only JSON-RPC 2.0 stdio design in `mcp-warehouse-tool-server` |
+| LLM Serving | [`vllm-project/vllm`](https://github.com/vllm-project/vllm) | Token-cost routing, latency-aware inference budgets, and serving trade-offs |
+
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
+
 ## Engineering Verification Matrix (45/45 Complete)
 
 <p align="center">
