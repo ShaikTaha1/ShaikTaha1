@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero-banner.svg" alt="Taha Shaik — Data Platform & AI Systems Engineer" width="100%" />
+  <img src="./assets/hero-banner.svg?v=3" alt="Taha Shaik — Data Platform & AI Systems Engineer" width="100%" />
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 All **20 open-source systems** compose into one cohesive **Data Platform & Applied AI Reference Stack**—every module runs locally with zero third-party runtime dependencies, unit tests, and green GitHub Actions CI.
 
 <p align="center">
-  <img src="./assets/platform-architecture.svg" alt="Reference Data Platform and AI Systems Architecture (20 Systems)" width="100%" />
+  <img src="./assets/platform-architecture.svg?v=3" alt="Reference Data Platform and AI Systems Architecture (20 Systems)" width="100%" />
 </p>
 
 <p align="center">
@@ -57,7 +57,7 @@ Operational LLM agents reading untrusted logs and SQL risk indirect prompt injec
 ## Engineering Verification Matrix (20 Systems)
 
 <p align="center">
-  <img src="./assets/coverage-matrix.svg" alt="20-System Engineering Verification Matrix" width="100%" />
+  <img src="./assets/coverage-matrix.svg?v=3" alt="20-System Engineering Verification Matrix" width="100%" />
 </p>
 
 ### Core Platform & AI Systems (1–10)

@@ -28,9 +28,9 @@
   <rect x="1" y="1" width="1198" height="278" rx="13" fill="none" stroke="#334155" stroke-width="1"/>
 
   <!-- Eyebrow tag -->
-  <rect x="56" y="42" width="232" height="26" rx="13" fill="#0F253E" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <rect x="56" y="42" width="270" height="26" rx="13" fill="#0F253E" stroke="#38BDF8" stroke-opacity="0.5"/>
   <circle cx="72" cy="55" r="4" fill="#2DD4BF"/>
-  <text x="84" y="59" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#BAE6FD" letter-spacing="0.8">TORONTO, ON · OPEN TO BUILD</text>
+  <text x="84" y="59" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#BAE6FD" letter-spacing="0.7">TORONTO, ON · OPEN TO BUILD</text>
 
   <!-- Name & Title -->
   <text x="56" y="122" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#F8FAFC" letter-spacing="-1">Taha Shaik</text>
