@@ -1,0 +1,6 @@
+[
+  {"name": "stg_orders", "depends_on": [], "join_count": 0, "cte_count": 1},
+  {"name": "stg_customers", "depends_on": [], "join_count": 0, "cte_count": 1},
+  {"name": "int_orders_enriched", "depends_on": ["stg_orders", "stg_customers"], "join_count": 3, "cte_count": 3},
+  {"name": "mart_revenue", "depends_on": ["int_orders_enriched"], "join_count": 2, "cte_count": 2}
+]

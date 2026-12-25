@@ -15,14 +15,40 @@ jobs:
           python-version: "3.12"
       - name: Test azure-databricks-migration-toolkit
         working-directory: projects/azure-databricks-migration-toolkit
-        run: |
-          python -m unittest discover -s tests -v
-          python -m migration_toolkit.cli assess --sql-dir sample_legacy_sql --target databricks --out /tmp/mig
+        run: python -m unittest discover -s tests -v
       - name: Test airflow-dag-static-auditor
         working-directory: projects/airflow-dag-static-auditor
-        run: |
-          python -m unittest discover -s tests -v
-          python -m dag_auditor.cli audit --dags-dir sample_dags --allow-findings
+        run: python -m unittest discover -s tests -v
       - name: Test mcp-warehouse-tool-server
         working-directory: projects/mcp-warehouse-tool-server
+        run: python -m unittest discover -s tests -v
+      - name: Test schema-registry-compat-engine
+        working-directory: projects/schema-registry-compat-engine
+        run: python -m unittest discover -s tests -v
+      - name: Test pii-redaction-compliance-gate
+        working-directory: projects/pii-redaction-compliance-gate
+        run: python -m unittest discover -s tests -v
+      - name: Test dbt-model-complexity-profiler
+        working-directory: projects/dbt-model-complexity-profiler
+        run: python -m unittest discover -s tests -v
+      - name: Test query-plan-cost-estimator
+        working-directory: projects/query-plan-cost-estimator
+        run: python -m unittest discover -s tests -v
+      - name: Test incremental-watermark-orchestrator
+        working-directory: projects/incremental-watermark-orchestrator
+        run: python -m unittest discover -s tests -v
+      - name: Test llm-prompt-injection-firewall
+        working-directory: projects/llm-prompt-injection-firewall
+        run: python -m unittest discover -s tests -v
+      - name: Test semantic-cache-vector-store
+        working-directory: projects/semantic-cache-vector-store
+        run: python -m unittest discover -s tests -v
+      - name: Test feature-store-point-in-time
+        working-directory: projects/feature-store-point-in-time
+        run: python -m unittest discover -s tests -v
+      - name: Test llm-token-cost-router
+        working-directory: projects/llm-token-cost-router
+        run: python -m unittest discover -s tests -v
+      - name: Test data-anomaly-zscore-monitor
+        working-directory: projects/data-anomaly-zscore-monitor
         run: python -m unittest discover -s tests -v

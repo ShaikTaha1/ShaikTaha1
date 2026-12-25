@@ -12,12 +12,12 @@
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
-## Reference Platform Architecture
+## Reference Platform Architecture (20 Systems)
 
-All **10 open-source systems** compose into one cohesive **Data Platform & Applied AI Reference Stack**—every module runs locally with zero third-party runtime dependencies and green GitHub Actions CI.
+All **20 open-source systems** compose into one cohesive **Data Platform & Applied AI Reference Stack**—every module runs locally with zero third-party runtime dependencies, unit tests, and green GitHub Actions CI.
 
 <p align="center">
-  <img src="./assets/platform-architecture.svg" alt="Reference Data Platform and AI Systems Architecture" width="100%" />
+  <img src="./assets/platform-architecture.svg" alt="Reference Data Platform and AI Systems Architecture (20 Systems)" width="100%" />
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@ Measured end-to-end on single-threaded Python 3.12 + SQLite (`medallion-lakehous
 </p>
 
 - **Architecture Record:** [`ADR-001`](https://github.com/ShaikTaha1/medallion-lakehouse-data-quality/blob/main/docs/ADR-001-lakehouse-design.md) — SHA-256 ingestion ledger, quarantine vs. crash-all trade-offs, SCD Type 2 determinism, explicit scale limits, and Delta/Snowflake mapping.
-- **Verified Suite:** [`medallion-lakehouse-data-quality`](https://github.com/ShaikTaha1/medallion-lakehouse-data-quality) [![CI](https://github.com/ShaikTaha1/medallion-lakehouse-data-quality/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/medallion-lakehouse-data-quality/actions) — **7/7 tests passing** (including failure-mode `WARN` gate & out-of-order replay chaos tests).
+- **Verified Suite:** [`medallion-lakehouse-data-quality`](https://github.com/ShaikTaha1/medallion-lakehouse-data-quality) [![CI](https://github.com/ShaikTaha1/medallion-lakehouse-data-quality/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/medallion-lakehouse-data-quality/actions) — **7/7 tests passing**.
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
@@ -48,19 +48,19 @@ Operational LLM agents reading untrusted logs and SQL risk indirect prompt injec
 </p>
 
 - **Safety Spec:** [`RFC-001`](https://github.com/ShaikTaha1/data-ops-ai-agent/blob/main/docs/RFC-001-agent-safety-boundary.md) — threat model, capability matrix, bounded evaluator retries, and phased rollout SLOs.
-- **Verified Suite:** [`data-ops-ai-agent`](https://github.com/ShaikTaha1/data-ops-ai-agent) [![CI](https://github.com/ShaikTaha1/data-ops-ai-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/data-ops-ai-agent/actions) — **10/10 tests passing** (path traversal blocked, indirect prompt injection resisted, `API_KEY`/`PASSWORD`/`Bearer` leak rejection).
+- **Verified Suite:** [`data-ops-ai-agent`](https://github.com/ShaikTaha1/data-ops-ai-agent) [![CI](https://github.com/ShaikTaha1/data-ops-ai-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/data-ops-ai-agent/actions) — **10/10 tests passing**.
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
-## Engineering Verification Matrix
+## Engineering Verification Matrix (20 Systems)
 
 <p align="center">
-  <img src="./assets/coverage-matrix.svg" alt="10-System Engineering Verification Matrix" width="100%" />
+  <img src="./assets/coverage-matrix.svg" alt="20-System Engineering Verification Matrix" width="100%" />
 </p>
 
-### Full Platform Suite (10 CI-Verified Systems)
+### Core Platform & AI Systems (1–10)
 
 | Layer | System | Capabilities | CI |
 | --- | --- | --- | --- |
@@ -74,6 +74,21 @@ Operational LLM agents reading untrusted logs and SQL risk indirect prompt injec
 | Evals | [`rag-eval-harness`](https://github.com/ShaikTaha1/rag-eval-harness) | Offline RAG benchmarks (TF-overlap, BM25, title-boosted): P@K, R@K, MRR, NDCG@K | [![CI](https://github.com/ShaikTaha1/rag-eval-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/rag-eval-harness/actions) |
 | Orchestration | [`airflow-dag-static-auditor`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/airflow-dag-static-auditor) | Zero-import AST linter catching secrets, top-level I/O, `catchup=True`, dup `task_id` | [![CI](https://github.com/ShaikTaha1/ShaikTaha1/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/ShaikTaha1/actions) |
 | Migration | [`azure-databricks-migration-toolkit`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/azure-databricks-migration-toolkit) | T-SQL/Oracle → Databricks Spark SQL / Snowflake compatibility & readiness scorer | [![CI](https://github.com/ShaikTaha1/ShaikTaha1/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/ShaikTaha1/actions) |
+
+### Compliance, Optimization, ML Infra & AI Security (11–20)
+
+| Layer | System | Capabilities | CI |
+| --- | --- | --- | --- |
+| Schemas | [`schema-registry-compat-engine`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/schema-registry-compat-engine) | Confluent-style `BACKWARD` / `FORWARD` / `FULL` schema compatibility & type widening | [![CI](https://github.com/ShaikTaha1/ShaikTaha1/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/ShaikTaha1/actions) |
+| Compliance | [`pii-redaction-compliance-gate`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/pii-redaction-compliance-gate) | PHIPA/HIPAA PII detector (email, phone, SSN, IPv4, Luhn credit card) & hash/mask modes | [![CI](https://github.com/ShaikTaha1/ShaikTaha1/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/ShaikTaha1/actions) |
+| dbt DAG | [`dbt-model-complexity-profiler`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/dbt-model-complexity-profiler) | Topological critical-path depth, cycle detection, fan-in/fan-out & hotspot scoring | [![CI](https://github.com/ShaikTaha1/ShaikTaha1/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/ShaikTaha1/actions) |
+| Query Opt | [`query-plan-cost-estimator`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/query-plan-cost-estimator) | Naive full-scan/nested-loop vs. partition-pruned hash-join I/O cost & speedup model | [![CI](https://github.com/ShaikTaha1/ShaikTaha1/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/ShaikTaha1/actions) |
+| Orchestrator | [`incremental-watermark-orchestrator`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/incremental-watermark-orchestrator) | DAG runner with retries, upstream-failure skipping & atomic watermark monotonicity | [![CI](https://github.com/ShaikTaha1/ShaikTaha1/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/ShaikTaha1/actions) |
+| AI Security | [`llm-prompt-injection-firewall`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/llm-prompt-injection-firewall) | Pre-LLM firewall blocking override, role-hijack, delimiter breakout, base64 smuggling & secrets | [![CI](https://github.com/ShaikTaha1/ShaikTaha1/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/ShaikTaha1/actions) |
+| LLM Infra | [`semantic-cache-vector-store`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/semantic-cache-vector-store) | Bigram cosine-similarity semantic response cache with TTL expiry, LRU & hit-rate stats | [![CI](https://github.com/ShaikTaha1/ShaikTaha1/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/ShaikTaha1/actions) |
+| ML Store | [`feature-store-point-in-time`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/feature-store-point-in-time) | Leakage-free `ASOF` feature join (`feature_ts <= label_ts`) with max-age TTL | [![CI](https://github.com/ShaikTaha1/ShaikTaha1/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/ShaikTaha1/actions) |
+| AI FinOps | [`llm-token-cost-router`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/llm-token-cost-router) | Complexity-aware `small`/`medium`/`frontier` routing, budget caps & savings report | [![CI](https://github.com/ShaikTaha1/ShaikTaha1/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/ShaikTaha1/actions) |
+| Observability | [`data-anomaly-zscore-monitor`](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/data-anomaly-zscore-monitor) | Robust MAD modified Z-score & IQR time-series anomaly alerting (`OK`/`WARN`/`CRITICAL`) | [![CI](https://github.com/ShaikTaha1/ShaikTaha1/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/ShaikTaha1/actions) |
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />

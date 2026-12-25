@@ -1,0 +1,1 @@
+{"name": "orders", "version": 1, "fields": [{"name": "order_id", "type": "string", "nullable": false}, {"name": "amount", "type": "int", "nullable": false}, {"name": "coupon", "type": "string", "nullable": true}]}
