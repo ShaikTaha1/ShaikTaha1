@@ -15,7 +15,7 @@ I design reliable cloud data pipelines, lakehouse architectures, data governance
 
 ---
 
-### Featured Projects (12 Live Repositories)
+### 10 Featured Engineering Showcase Projects
 
 #### 1. Lakehouse, Streaming & Warehouse Engineering
 
@@ -25,16 +25,26 @@ I design reliable cloud data pipelines, lakehouse architectures, data governance
 | [**`cdc-event-stream-processor`**](https://github.com/ShaikTaha1/cdc-event-stream-processor) | Kafka/Debezium-style **CDC stream materializer** with LSN ordering guards, `DELETE` tombstones, dead-letter queue (DLQ), offset checkpointing, and idempotent replay. | [![CI](https://github.com/ShaikTaha1/cdc-event-stream-processor/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/cdc-event-stream-processor/actions) |
 | [**`sql-lineage-column-tracer`**](https://github.com/ShaikTaha1/sql-lineage-column-tracer) | Static SQL parser extracting **CTE-aware table & column-level lineage**, upstream/downstream blast-radius tracing, JSON graph export, and Mermaid diagrams. | [![CI](https://github.com/ShaikTaha1/sql-lineage-column-tracer/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/sql-lineage-column-tracer/actions) |
 | [**`snowflake-cost-guard`**](https://github.com/ShaikTaha1/snowflake-cost-guard) | **Warehouse FinOps analyzer** estimating credit & dollar burn from `QUERY_HISTORY`, flagging `SELECT *`, `CROSS JOIN`, poor partition pruning, disk spilling, and oversized warehouses. | [![CI](https://github.com/ShaikTaha1/snowflake-cost-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/snowflake-cost-guard/actions) |
-| [**`data-contract-validator`**](https://github.com/ShaikTaha1/data-contract-validator) | Declarative **data contract engine** validating CSV/JSONL feeds for types, nullability, uniqueness, enums, regex rules, bounds, and breaking vs. non-breaking schema evolution. | [![CI](https://github.com/ShaikTaha1/data-contract-validator/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/data-contract-validator/actions) |
 
-#### 2. AI Agents & RAG Systems
+#### 2. AI Agents, RAG & Model Context Protocol (MCP)
 
 | Project | Focus & Highlights | CI |
 | --- | --- | --- |
 | [**`data-ops-ai-agent`**](https://github.com/ShaikTaha1/data-ops-ai-agent) | Transparent Python **tool-calling AI agent** for pipeline incident triage & SQL diagnostics with read-only tools, **human-in-the-loop approval gates**, 6-point evaluator-optimizer rubric, and JSONL audit logs. | [![CI](https://github.com/ShaikTaha1/data-ops-ai-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/data-ops-ai-agent/actions) |
+| [**`mcp-warehouse-tool-server`**](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/mcp-warehouse-tool-server) | Minimal **MCP JSON-RPC 2.0 stdio server** exposing guarded read-only SQL warehouse tools (`list_tables`, `describe_table`, `preview_rows`, `run_readonly_select`) with injection/mutation blocking & row caps. | [![CI](https://github.com/ShaikTaha1/ShaikTaha1/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/ShaikTaha1/actions) |
 | [**`rag-eval-harness`**](https://github.com/ShaikTaha1/rag-eval-harness) | Offline **RAG retrieval benchmark** comparing TF-overlap, BM25, and title-boosted BM25 with **Precision@K, Recall@K, MRR, NDCG@K**, and faithfulness token-overlap reports. | [![CI](https://github.com/ShaikTaha1/rag-eval-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/rag-eval-harness/actions) |
 
-#### 3. Cloud, Warehouse & Applied AI Portfolio
+#### 3. Data Governance, Orchestration & Cloud Migration
+
+| Project | Focus & Highlights | CI |
+| --- | --- | --- |
+| [**`data-contract-validator`**](https://github.com/ShaikTaha1/data-contract-validator) | Declarative **data contract engine** validating CSV/JSONL feeds for types, nullability, uniqueness, enums, regex rules, bounds, and breaking vs. non-breaking schema evolution. | [![CI](https://github.com/ShaikTaha1/data-contract-validator/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/data-contract-validator/actions) |
+| [**`airflow-dag-static-auditor`**](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/airflow-dag-static-auditor) | Safe **AST static linter for Apache Airflow DAGs** (no Airflow runtime required) catching `catchup=True`, dynamic `start_date`, missing retries/tags, duplicate `task_id`s, top-level I/O, and hardcoded secrets. | [![CI](https://github.com/ShaikTaha1/ShaikTaha1/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/ShaikTaha1/actions) |
+| [**`azure-databricks-migration-toolkit`**](https://github.com/ShaikTaha1/ShaikTaha1/tree/main/projects/azure-databricks-migration-toolkit) | Legacy **T-SQL / Oracle compatibility scanner** producing migration readiness scores (0–100) and target rewrite guidance for **Databricks Spark SQL** and **Snowflake**. | [![CI](https://github.com/ShaikTaha1/ShaikTaha1/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/ShaikTaha1/actions) |
+
+---
+
+### Additional Cloud, Warehouse & Applied AI Projects
 
 | Project | Stack | Summary |
 | --- | --- | --- |

@@ -1,0 +1,9 @@
+[project]
+name = "airflow-dag-static-auditor"
+version = "0.1.0"
+description = "Zero-dependency Python AST auditor catching Apache Airflow DAG anti-patterns in CI without installing Airflow."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+dag-audit = "dag_auditor.cli:main"
